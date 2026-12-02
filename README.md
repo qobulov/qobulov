@@ -1,31 +1,133 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hi,+There!+👋;This+is+Azizbek👨‍💻&center=true&size=30">
-  </a>
-  <h3 align="center">I am a Go backend developer who is passionate about coding, video editing, and creating videos. I enjoy working on complex challenges and building efficient solutions.</h3>
-</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=qobulov&label=Profile%20views&color=0e75b6&style=flat" alt="qobulov" /> </p>
-
-- 🔭 I’m currently working on [Gitlab](https://gitlab.com/qobulov)
-
-- 👨‍💻 All of my projects are available at [Github](https://github.com/qobulov)
-
-- 📫 How to reach me **azizbekqobulov05@gmail.com**
-
-- ⚡ Fun fact **T_T**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/azxxbek" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="azxxbek" height="30" width="40" /></a>
-<a href="https://fb.com/azxxbek" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="azxxbek" height="30" width="40" /></a>
-<a href="https://instagram.com/azxxbek" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="azxxbek" height="30" width="40" /></a>
-<a href="https://www.youtube.com/@proniumx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="proniumx" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/qobulov" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="qobulov" height="30" width="40" /></a>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,50:5DC9E2,100:7B61FF&height=220&section=header&text=Azizbek%20Qobulov&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Go%20Backend%20Developer%20%7C%20Bots%20and%20Games%20%7C%20Video%20Creator&descSize=18&descAlignY=58&animation=fadeIn" alt="Azizbek Qobulov" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00ADD8&center=true&vCenter=true&width=620&lines=Hi+there!+I'm+Azizbek+%F0%9F%91%8B;I+build+fast%2C+boring%2C+reliable+Go+backends;Microservices+%E2%80%A2+gRPC+%E2%80%A2+Kafka+%E2%80%A2+PostgreSQL;Telegram+bots+with+AI+and+Mini+App+games;I+also+edit+videos+on+YouTube+%F0%9F%8E%AC" alt="Typing intro" />
+  </a>
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/qobulov"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="qobulov" /></a></p><br><br>
+<p align="center">
+  <a href="https://twitter.com/azxxbek"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/azxxbek"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@proniumx"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://fb.com/azxxbek"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.leetcode.com/qobulov"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://gitlab.com/qobulov"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
+  <a href="mailto:azizbekqobulov05@gmail.com"><img src="https://img.shields.io/badge/Email-00ADD8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=qobulov&label=Profile%20views&color=00ADD8&style=flat-square" alt="Profile views" />
+</p>
+
+---
+
+## 👨‍💻 About me
+
+```go
+type Engineer struct {
+	Name     string
+	Role     string
+	Stack    []string
+	Believes []string
+	Hobbies  []string
+}
+
+var Azizbek = Engineer{
+	Name:     "Azizbek Qobulov",
+	Role:     "Go Backend Developer",
+	Stack:    []string{"Go", "gRPC", "PostgreSQL", "Redis", "Kafka", "RabbitMQ", "Docker", "Linux"},
+	Believes: []string{"boring code wins", "tests before trust", "architecture only when complexity demands it"},
+	Hobbies:  []string{"video editing", "making YouTube videos", "building games for my bots"},
+}
+```
+
+- 🔭 Building backend services and microservices at work on **[GitLab](https://gitlab.com/qobulov)**
+- 🤖 Shipping a **Telegram AI bot** with a whole game platform inside it (see below)
+- 🌱 Getting deeper into distributed systems, performance and frontend
+- ⚡ Fun fact: my bot has more commits than I have hours of sleep this year
+
+---
+
+## 🚀 Featured project
+
+<table>
+  <tr>
+    <td width="100%">
+      <h3>🤖 <a href="https://github.com/qobulov/telegram-ai-bot">telegram-ai-bot</a></h3>
+      <p>
+        A Telegram chat character written in Go: <b>Maria</b>, a quick-witted group-chat regular powered by Google Gemini,
+        with memory in PostgreSQL and tools checked in code — weather, prayer times, exchange rates, football, Wikipedia,
+        MLBB stats, polls, moderation and more. Around her lives a full <b>Telegram Mini App game platform</b>.
+      </p>
+      <ul>
+        <li>🃏 <b>Kartalar</b> — anime card collecting: limited-time events with pity, a player market, arena, tower and weekly prizes</li>
+        <li>🐉 <b>Boss raids</b>, 🕵️ <b>Mafia</b>, 🐍 <b>Space snake</b>, 🔢 <b>2048</b> and more games inside Telegram</li>
+        <li>📊 Group stats, ranks, reputation and an in-app economy with Telegram Stars</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/commits-1000%2B-00ADD8?style=flat-square" alt="1000+ commits" />
+        <img src="https://img.shields.io/badge/Go-120k%2B%20lines-00ADD8?style=flat-square&logo=go&logoColor=white" alt="120k+ lines of Go" />
+        <img src="https://img.shields.io/badge/migrations-160%2B-336791?style=flat-square&logo=postgresql&logoColor=white" alt="160+ migrations" />
+        <img src="https://img.shields.io/badge/dependencies-just%20pgx-7B61FF?style=flat-square" alt="One dependency" />
+        <img src="https://img.shields.io/badge/AI-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+### 🧩 More projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [simple-load-balancer](https://github.com/qobulov/simple-load-balancer) | HTTP load balancer from scratch, config-driven | Go |
+| [ucode_go_chat_service](https://github.com/qobulov/ucode_go_chat_service) | Real-time chat microservice with Flutter integration docs | Go · PostgreSQL · Socket.IO |
+| [LocalEats](https://github.com/qobulov/LocalEats) | Food ordering: user and order services behind an API gateway | Go · gRPC · Docker |
+| [CLI-in-Golang](https://github.com/qobulov/CLI-in-Golang) | CLI apps: weather, crypto prices, gym tracker | Go |
+| [LMS-matrix](https://github.com/qobulov/LMS-matrix) | Learning management system, from client spec to app | JavaScript |
+
+---
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <b>Backend</b><br/>
+  <img src="https://skillicons.dev/icons?i=go,python,c,cs&theme=dark" alt="Languages" />
+</p>
+<p align="center">
+  <b>Data & messaging</b><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,kafka,rabbitmq&theme=dark" alt="Data" />
+</p>
+<p align="center">
+  <b>Infra & tools</b><br/>
+  <img src="https://skillicons.dev/icons?i=docker,linux,aws,git,github,gitlab,postman,vercel&theme=dark" alt="Infra" />
+</p>
+<p align="center">
+  <b>Frontend & creative</b><br/>
+  <img src="https://skillicons.dev/icons?i=js,html,css,unity,ps,pr&theme=dark" alt="Frontend and creative" />
+</p>
+
+---
+
+## 🐍 Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qobulov/qobulov/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/qobulov/qobulov/output/snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/qobulov/qobulov/output/snake.svg" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/qobulov"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,50:5DC9E2,100:00ADD8&height=120&section=footer" alt="" />
+</p>
